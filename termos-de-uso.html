@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#F2F2F2" />
+<title>Termos de Uso | Voke Studios</title>
+<meta name="description" content="Termos de Uso da landing page de percursos personalizados da Voke Studios." />
+<meta name="robots" content="noindex, follow" />
+<link rel="icon" type="image/webp" href="assets/logo-voke.webp" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .legal{padding:calc(66px + 3rem) 0 4rem}
+  .legal h1{font-size:clamp(1.8rem,1.3rem + 2vw,2.6rem);margin-bottom:.4rem}
+  .legal .upd{color:var(--txt-3);font-size:.86rem;margin-bottom:2.4rem}
+  .legal h2{font-size:clamp(1.15rem,1rem + .7vw,1.45rem);margin:2.4rem 0 .7rem}
+  .legal p,.legal li{color:var(--txt-2);font-size:.98rem}
+  .legal a{color:var(--red-d);text-decoration:underline;text-underline-offset:2px}
+  .legal ul{display:grid;gap:.55rem;margin:0 0 1.1rem}
+  .legal li{position:relative;padding-left:1.4rem}
+  .legal li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--red)}
+  .legal .back{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;margin-top:2.6rem;font-weight:600;text-decoration:none}
+  .fill{color:var(--red-d);font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="nav is-stuck">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="index.html" aria-label="Voke Studios — início">
+      <img src="assets/logo-voke.webp" alt="Voke Studios" width="120" height="36" />
+    </a>
+  </div>
+</header>
+
+<main class="legal">
+  <div class="wrap wrap--narrow">
+    <h1>Termos de Uso</h1>
+    <p class="upd">Última atualização: <span class="fill">[INSERIR DATA]</span></p>
+
+    <p>Estes Termos regulam o uso desta landing page, mantida pela <span class="fill">[RAZÃO SOCIAL]</span>, CNPJ nº <span class="fill">[CNPJ]</span> ("Voke Studios"). Ao navegar ou enviar dados pelo formulário, você declara que leu e concorda com as condições abaixo.</p>
+
+    <h2>1. Objeto da página</h2>
+    <p>Esta página apresenta os projetos personalizados de percursos da Voke Studios e permite o envio de uma ideia para avaliação. O envio do formulário <strong>não constitui proposta comercial, contrato ou garantia de execução do projeto</strong>: cada solicitação passa por avaliação prévia de viabilidade.</p>
+
+    <h2>2. Informações apresentadas</h2>
+    <p>As possibilidades de personalização apresentadas têm caráter informativo e dependem das características de cada ideia. Escopo, prazos, quantidades, valores e condições comerciais são definidos diretamente com a Voke, caso a caso, após a análise do briefing.</p>
+
+    <h2>3. Conteúdo enviado por você</h2>
+    <p>Ao descrever um percurso, você declara que as informações são verdadeiras e que possui os direitos necessários sobre eventuais conteúdos enviados. A Voke pode recusar solicitações que violem direitos de terceiros ou a legislação aplicável.</p>
+
+    <h2>4. Propriedade intelectual</h2>
+    <p>Textos, imagens, vídeos, layout e código desta página pertencem à Voke Studios ou a seus licenciantes, sendo vedada a reprodução sem autorização prévia por escrito. Marcas de terceiros eventualmente citadas pertencem aos seus respectivos titulares.</p>
+
+    <h2>5. Uso adequado</h2>
+    <ul>
+      <li>É proibido enviar dados falsos, de terceiros sem autorização ou conteúdo ilícito;</li>
+      <li>É proibido tentar burlar mecanismos de segurança, realizar varreduras, injeções de código ou envios automatizados;</li>
+      <li>Envios identificados como automatizados ou fraudulentos poderão ser bloqueados sem aviso prévio.</li>
+    </ul>
+
+    <h2>6. Disponibilidade</h2>
+    <p>Empregamos esforços para manter a página disponível e estável, mas ela pode ficar indisponível por manutenção, falhas de terceiros ou eventos fora do nosso controle, sem que isso gere obrigação de indenizar.</p>
+
+    <h2>7. Privacidade</h2>
+    <p>O tratamento dos dados enviados segue a nossa <a href="politica-de-privacidade.html">Política de Privacidade</a>, parte integrante destes Termos.</p>
+
+    <h2>8. Foro e contato</h2>
+    <p>Estes Termos são regidos pelas leis brasileiras, elegendo-se o foro da comarca de <span class="fill">[CIDADE/UF]</span>. Dúvidas podem ser encaminhadas para <span class="fill">[E-MAIL DE CONTATO]</span>.</p>
+
+    <a class="back" href="index.html">&larr; Voltar para a página</a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__bar">
+    <p>&copy; <span id="ano">2026</span> Voke Studios. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+</body>
+</html>
